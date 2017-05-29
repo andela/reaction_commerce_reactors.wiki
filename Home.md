@@ -7,4 +7,4 @@ _Take Note of below Guides:_
 
 [Commit Messages Format](https://github.com/andela/reaction_commerce_reactors/wiki/Commit-Messages)
 
-[PR naming](https://github.com/andela/reactors-cards-for-humanity/wiki/PR-naming-and-Description)
+[PR naming](https://github.com/andela/reaction_commerce_reactors/wiki/PR-naming-and-Description)
